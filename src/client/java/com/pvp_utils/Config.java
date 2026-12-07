@@ -70,6 +70,8 @@ public class Config {
     public static String encryptedChatKey = "";
     public static boolean encryptPublicChat = false;
     public static boolean encryptPrivateChat = false;
+    public static boolean publicChat = true;
+    public static boolean blockServerResourcePacks = true;
     public static boolean tacticalPing = false;
     public static int tacticalPingDoubleClickInterval = 300;
     public static boolean tacticalPingSound = true;
@@ -1093,8 +1095,9 @@ public class Config {
             new ModuleRule("SneakAnimationAdjustment", "noSneakAnimation", "noSneakAnimation", "sneakDropScale", "sneakAnimationSpeed"),
             new ModuleRule("AutoScreenshot", "autoScreenshot", "autoScreenshot"),
             new ModuleRule("AutoGG", "autoGG", "autoGG"),
-            new ModuleRule("ClientEncryptedChat", "encryptedChat", "", "encryptPublicChat", "encryptPrivateChat"),
+            new ModuleRule("ClientEncryptedChat", "encryptedChat", "", "encryptPublicChat", "encryptPrivateChat", "publicChat"),
             new ModuleRule("TacticalPing", "tacticalPing", "tacticalPing"),
+            new ModuleRule("ServerResourcePackGuard", "resourcePackGuard", "blockServerResourcePacks"),
             new ModuleRule("ServerAutoLogin", "serverAutoLogin", "serverAutoLogin", "serverAutoLoginRules", "serverAutoLoginMode"),
             new ModuleRule("FoodInfo", "foodInfo", "foodInfo"),
             new ModuleRule("LowHealthWarning", "lowHealthNotify", "lowHealthNotify"),
